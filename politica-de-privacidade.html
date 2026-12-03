@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade | Lottus Marketing</title>
+  <meta name="description" content="Política de Privacidade da Lottus Marketing e da demonstração Lottus IA, em conformidade com a LGPD.">
+  <meta name="author" content="Lottus Marketing">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#FAFAFA" id="meta-theme-color">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Lottus Marketing">
+  <meta property="og:title" content="Política de Privacidade | Lottus Marketing">
+  <meta property="og:description" content="Saiba como a Lottus Marketing trata dados pessoais no site e no atendimento pelo WhatsApp.">
+  <meta property="og:url" content="https://lottusmarketing.com.br/politica-de-privacidade.html">
+  <meta property="og:image" content="assets/logo.png">
+
+  <!-- Favicon oficial da Lottus -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+
+  <!-- Aplicacao antecipada do tema antes da renderizacao para evitar piscada -->
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = localStorage.getItem('lottus-theme');
+        if (saved === 'light' || saved === 'dark') {
+          theme = saved;
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (e) {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.getElementById('meta-theme-color');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#13151B' : '#FAFAFA');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- =========================================================
+       HEADER FIXO
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Lottus Marketing, voltar à página inicial">
+        <span class="brand-logo-wrap">
+          <img src="assets/logo.png" alt="Logo Lottus Marketing" class="brand-logo" width="32" height="32">
+        </span>
+        <span class="brand-name" data-config="companyName">Lottus Marketing</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="index.html#demonstracao" class="nav-link">Demonstração</a>
+        <a href="index.html#resultados" class="nav-link">Resultados</a>
+        <a href="index.html#como-funciona" class="nav-link">Como funciona</a>
+        <a href="index.html#quem-somos" class="nav-link">Quem somos</a>
+        <a href="index.html#implantacao" class="nav-link">Implantação</a>
+        <a href="index.html#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Alternar entre modo claro e escuro"
+          aria-pressed="false"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a
+          href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+          class="btn btn-primary btn-sm header-wa-btn"
+          data-wa-cta="header"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>WhatsApp</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav container" aria-label="Navegação mobile">
+        <a href="index.html" class="mobile-nav-link">Voltar ao site</a>
+        <a href="index.html#demonstracao" class="mobile-nav-link">Demonstração</a>
+        <a href="index.html#como-funciona" class="mobile-nav-link">Como funciona</a>
+        <a href="index.html#quem-somos" class="mobile-nav-link">Quem somos</a>
+        <a href="index.html#faq" class="mobile-nav-link">Perguntas frequentes</a>
+        <div class="mobile-drawer-footer">
+          <a
+            href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+            class="btn btn-primary btn-block"
+            data-wa-cta="header"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Falar no WhatsApp</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="legal-section" aria-labelledby="privacy-heading">
+      <div class="container legal-container">
+        <a href="index.html" class="legal-back-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5"></path>
+            <path d="m12 19-7-7 7-7"></path>
+          </svg>
+          <span>Voltar ao site</span>
+        </a>
+
+        <article class="legal-card">
+          <p class="section-eyebrow">Transparência e LGPD</p>
+          <h1 class="legal-title" id="privacy-heading">Política de Privacidade</h1>
+          <p class="legal-updated">Última atualização: 03 de dezembro de 2026.</p>
+
+          <div class="legal-content">
+            <section class="legal-block">
+              <h2>1. Quem somos</h2>
+              <p>
+                A <strong>Lottus Marketing</strong> atua em Santos/SP com soluções de tecnologia, automação e marketing. Nosso canal oficial de contato é o WhatsApp
+                <a
+                  href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+                  class="legal-inline-link"
+                  data-wa-cta="privacy"
+                  data-wa-display
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >+55 13 98233-6521</a>.
+              </p>
+            </section>
+
+            <section class="legal-block">
+              <h2>2. Quais dados tratamos</h2>
+              <p>
+                A demonstração interativa disponível no site funciona apenas no seu navegador e não coleta nem envia dados pessoais para servidores externos. Quando você nos chama pelo WhatsApp, tratamos somente as informações que você escolher enviar na conversa, como nome, número de telefone e mensagem.
+              </p>
+            </section>
+
+            <section class="legal-block">
+              <h2>3. Para que usamos esses dados</h2>
+              <p>
+                Usamos as informações enviadas por você exclusivamente para responder ao seu contato, tirar dúvidas e apresentar a solução Lottus IA.
+              </p>
+            </section>
+
+            <section class="legal-block">
+              <h2>4. Cookies e rastreamento</h2>
+              <p>
+                Este site não utiliza cookies de rastreamento, pixels de terceiros nem anúncios. Caso você altere o tema visual entre claro e escuro, apenas essa preferência de exibição fica salva localmente no seu navegador.
+              </p>
+            </section>
+
+            <section class="legal-block">
+              <h2>5. Compartilhamento de dados</h2>
+              <p>
+                Não vendemos, alugamos nem comercializamos dados pessoais com terceiros.
+              </p>
+            </section>
+
+            <section class="legal-block">
+              <h2>6. Direitos do titular (LGPD)</h2>
+              <p>
+                De acordo com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), você pode solicitar a qualquer momento o acesso, a correção ou a exclusão dos seus dados pessoais mantidos em nossos canais de atendimento.
+              </p>
+            </section>
+
+            <section class="legal-block">
+              <h2>7. Como solicitar</h2>
+              <p>
+                Para exercer qualquer direito ou esclarecer dúvidas sobre esta política, envie uma mensagem diretamente pelo WhatsApp
+                <a
+                  href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+                  class="legal-inline-link"
+                  data-wa-cta="privacy"
+                  data-wa-display
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >+55 13 98233-6521</a>.
+              </p>
+            </section>
+          </div>
+
+          <div class="legal-actions">
+            <a href="index.html" class="btn btn-secondary">Voltar ao site</a>
+            <a
+              href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+              class="btn btn-primary"
+              data-wa-cta="privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Falar no WhatsApp</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       RODAPE
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-lockup footer-brand-lockup">
+            <span class="brand-logo-wrap">
+              <img src="assets/logo.png" alt="Logo Lottus Marketing" class="brand-logo" width="30" height="30">
+            </span>
+            <span class="brand-name" data-config="companyName">Lottus Marketing</span>
+          </a>
+          <p class="footer-desc">
+            Tecnologia, automação e marketing para clínicas que querem atender melhor e aproveitar mais oportunidades.
+          </p>
+          <p class="footer-location" data-config="location">Santos/SP</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Voltar ao site</a></li>
+            <li><a href="index.html#demonstracao">Demonstração</a></li>
+            <li><a href="index.html#como-funciona">Como funciona</a></li>
+            <li><a href="index.html#quem-somos">Quem somos</a></li>
+            <li><a href="index.html#faq">Perguntas frequentes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul class="footer-links">
+            <li>
+              <a
+                href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+                data-wa-cta="footer"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="footer-wa-link"
+              >
+                WhatsApp: <span data-wa-display>+55 13 98233-6521</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com/lottus_marketing" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">
+                Instagram: <span data-config="instagramHandle">@lottus_marketing</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://lottusmarketing.com.br" data-config-href="domainUrl" target="_blank" rel="noopener noreferrer">
+                <span data-config="domain">lottusmarketing.com.br</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          &copy; <span id="current-year"></span> <span data-config="companyName">Lottus Marketing</span>. Todos os direitos reservados.
+          <span id="footer-legal-extra" hidden></span>
+        </p>
+        <div class="footer-legal-links">
+          <a href="index.html" class="footer-privacy-link">Voltar ao site</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Texto genérico, revisar com apoio jurídico. -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lottus IA: Secretária Virtual para Clínicas Odontológicas | Lottus Marketing</title>
+  <meta name="description" content="A Lottus IA atende o WhatsApp da sua clínica odontológica, tira dúvidas e auxilia no agendamento de consultas mesmo fora do horário comercial.">
+  <meta name="author" content="Lottus Marketing">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#FAFAFA" id="meta-theme-color">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Lottus Marketing">
+  <meta property="og:title" content="Lottus IA: Secretária Virtual para Clínicas Odontológicas">
+  <meta property="og:description" content="Seu próximo paciente pode estar esperando uma resposta agora. Atenda o WhatsApp da sua clínica 24 horas com a Lottus IA.">
+  <meta property="og:url" content="https://lottusmarketing.com.br">
+  <meta property="og:image" content="assets/logo.png">
+
+  <!-- Favicon oficial da Lottus -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+
+  <!-- Aplicacao antecipada do tema antes da renderizacao para evitar piscada -->
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = localStorage.getItem('lottus-theme');
+        if (saved === 'light' || saved === 'dark') {
+          theme = saved;
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (e) {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.getElementById('meta-theme-color');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#13151B' : '#FAFAFA');
+    })();
+  </script>
+
+  <!-- Familia tipografica unica (Inter, com fallback de sistema) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- =========================================================
+       HEADER FIXO
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-lockup" aria-label="Lottus Marketing, página inicial">
+        <span class="brand-logo-wrap">
+          <img src="assets/logo.png" alt="Logo Lottus Marketing" class="brand-logo" width="32" height="32">
+        </span>
+        <span class="brand-name" data-config="companyName">Lottus Marketing</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#demonstracao" class="nav-link">Demonstração</a>
+        <a href="#resultados" class="nav-link">Resultados</a>
+        <a href="#como-funciona" class="nav-link">Como funciona</a>
+        <a href="#quem-somos" class="nav-link">Quem somos</a>
+        <a href="#implantacao" class="nav-link">Implantação</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Alternar entre modo claro e escuro"
+          aria-pressed="false"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a
+          href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+          class="btn btn-primary btn-sm header-wa-btn"
+          data-wa-cta="header"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>WhatsApp</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav container" aria-label="Navegação mobile">
+        <a href="#demonstracao" class="mobile-nav-link">Demonstração</a>
+        <a href="#resultados" class="mobile-nav-link">Resultados</a>
+        <a href="#como-funciona" class="mobile-nav-link">Como funciona</a>
+        <a href="#quem-somos" class="mobile-nav-link">Quem somos</a>
+        <a href="#implantacao" class="mobile-nav-link">Implantação</a>
+        <a href="#faq" class="mobile-nav-link">Perguntas frequentes</a>
+        <a href="#servicos" class="mobile-nav-link">Outros serviços</a>
+        <div class="mobile-drawer-footer">
+          <a
+            href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+            class="btn btn-primary btn-block"
+            data-wa-cta="header"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Falar no WhatsApp</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- =========================================================
+         HERO - PRIMEIRA TELA
+         ========================================================= -->
+    <section class="hero-section" id="inicio" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="section-eyebrow">Lottus IA para clínicas odontológicas</p>
+
+          <h1 class="hero-title" id="hero-heading" data-config="heroTitle">
+            Seu próximo paciente pode estar esperando uma resposta agora.
+          </h1>
+
+          <p class="hero-subtitle" data-config="heroSubtitle">
+            A Lottus IA responde o WhatsApp da sua clínica, tira dúvidas e marca consultas mesmo quando a recepção não pode atender.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#demonstracao" class="btn btn-primary btn-lg">
+              <span>Conhecer a demonstração</span>
+            </a>
+
+            <a
+              href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+              class="btn btn-secondary btn-lg"
+              data-wa-cta="hero"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Falar com a Lottus</span>
+            </a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Principais pontos">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Atendimento 24 horas</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Auxílio no agendamento</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Repasse para a equipe quando preciso</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Celular estatico com conversa ilustrativa -->
+        <div class="hero-visual">
+          <figure class="phone-figure">
+            <div class="phone-frame phone-frame-static" aria-label="Exemplo de conversa de agendamento no celular">
+              <div class="phone-notch" aria-hidden="true"></div>
+
+              <div class="msg-app-header msg-app-header-light">
+                <div class="msg-header-left">
+                  <span class="msg-avatar">
+                    <img src="assets/logo.png" alt="Logo Lottus" width="24" height="24">
+                  </span>
+                  <div class="msg-contact-info">
+                    <strong class="msg-contact-name" data-clinic-name>Sua Clínica</strong>
+                    <span class="msg-contact-status">online</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="msg-canvas msg-canvas-static">
+                <div class="msg-row msg-row-out">
+                  <div class="msg-bubble msg-bubble-out">
+                    <p>Boa noite! Vocês têm horário amanhã para avaliação?</p>
+                    <span class="msg-meta">
+                      <span>21:14</span>
+                      <svg class="msg-ticks" viewBox="0 0 18 11" fill="none" aria-hidden="true">
+                        <path d="M1.5 5.8 4.8 9.2 11.5 1.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M6.5 5.8 9.8 9.2 16.5 1.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="msg-row msg-row-in">
+                  <div class="msg-bubble msg-bubble-in">
+                    <p>Boa noite! Tenho horários amanhã às 10:30 e às 15:00. Qual fica melhor para você?</p>
+                    <span class="msg-meta"><span>21:14</span></span>
+                  </div>
+                </div>
+
+                <div class="msg-row msg-row-out">
+                  <div class="msg-bubble msg-bubble-out">
+                    <p>15:00</p>
+                    <span class="msg-meta">
+                      <span>21:15</span>
+                      <svg class="msg-ticks" viewBox="0 0 18 11" fill="none" aria-hidden="true">
+                        <path d="M1.5 5.8 4.8 9.2 11.5 1.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M6.5 5.8 9.8 9.2 16.5 1.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="msg-row msg-row-in">
+                  <div class="msg-bubble msg-bubble-in">
+                    <p>Pronto, sua avaliação está marcada para amanhã às 15:00.</p>
+                    <span class="msg-meta"><span>21:15</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption class="phone-caption">Exemplo ilustrativo</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         DEMONSTRACAO INTERATIVA (FORMATO APLICATIVO DE MENSAGENS)
+         ========================================================= -->
+    <section class="section demo-section" id="demonstracao" aria-labelledby="demo-heading">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <p class="section-eyebrow">Demonstração</p>
+          <h2 class="section-title" id="demo-heading">Teste o atendimento como se fosse um paciente</h2>
+          <p class="section-subtitle">
+            Escolha uma situação abaixo ou escreva uma mensagem no celular.
+          </p>
+        </div>
+
+        <!-- 5 Botoes de cenario acima do celular -->
+        <div class="demo-scenarios-bar" id="scenario-list" role="group" aria-label="Escolher situação de atendimento">
+          <button type="button" class="scenario-tab is-active" data-scenario="agendamento">Marcar consulta</button>
+          <button type="button" class="scenario-tab" data-scenario="convenio">Convênio</button>
+          <button type="button" class="scenario-tab" data-scenario="reagendamento">Remarcar</button>
+          <button type="button" class="scenario-tab" data-scenario="humano">Falar com uma pessoa</button>
+          <button type="button" class="scenario-tab" data-scenario="fora-expediente">Fora do horário</button>
+        </div>
+
+        <!-- Moldura de celular no estilo aplicativo de mensagens -->
+        <div class="demo-phone-wrap">
+          <div class="phone-frame phone-frame-interactive" id="demo-shell">
+            <div class="phone-notch" aria-hidden="true"></div>
+
+            <div class="msg-app-header msg-app-header-wa">
+              <div class="msg-header-left">
+                <span class="msg-back-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 12H5"></path>
+                    <path d="m12 19-7-7 7-7"></path>
+                  </svg>
+                </span>
+                <span class="msg-avatar">
+                  <img src="assets/logo.png" alt="Avatar da clínica" width="26" height="26">
+                </span>
+                <div class="msg-contact-info">
+                  <strong class="msg-contact-name" id="demo-contact-name" data-clinic-name>Sua Clínica</strong>
+                  <span class="msg-contact-status" id="demo-contact-status">online</span>
+                </div>
+              </div>
+
+              <div class="msg-header-icons" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                  <rect x="1" y="5" width="15" height="14" rx="2"></rect>
+                </svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <circle cx="12" cy="5" r="1.7"></circle>
+                  <circle cx="12" cy="12" r="1.7"></circle>
+                  <circle cx="12" cy="19" r="1.7"></circle>
+                </svg>
+              </div>
+            </div>
+
+            <div class="msg-canvas msg-canvas-interactive" id="demo-messages" role="log" aria-live="polite" aria-label="Conversa simulada com a clínica"></div>
+
+            <div class="msg-typing-wrap" id="demo-typing" hidden>
+              <div class="msg-bubble msg-bubble-in msg-bubble-typing">
+                <span>digitando...</span>
+              </div>
+            </div>
+
+            <div class="msg-quick-replies" id="demo-quick-replies" aria-label="Respostas rápidas"></div>
+
+            <form class="msg-composer" id="demo-form" autocomplete="off">
+              <div class="msg-input-shell">
+                <span class="msg-composer-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                    <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                    <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                  </svg>
+                </span>
+                <label for="demo-input" class="sr-only">Digite uma mensagem como paciente</label>
+                <input
+                  type="text"
+                  id="demo-input"
+                  class="msg-input"
+                  placeholder="Mensagem"
+                  maxlength="240"
+                >
+                <span class="msg-composer-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"></path>
+                  </svg>
+                </span>
+              </div>
+
+              <button type="submit" class="msg-action-btn" id="demo-send-btn" aria-label="Enviar mensagem">
+                <svg class="icon-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="22"></line>
+                </svg>
+                <svg class="icon-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="demo-footer-actions">
+          <button type="button" class="btn btn-secondary" id="demo-reset-btn">Reiniciar</button>
+          <a
+            href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+            class="btn btn-primary"
+            data-wa-cta="demo"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Quero isso na minha clínica</span>
+          </a>
+        </div>
+
+        <p class="demo-disclaimer">
+          Demonstração simulada. No atendimento real, a Lottus IA usa os dados da sua clínica.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         RESULTADOS E INDICADORES
+         ========================================================= -->
+    <section class="section results-section" id="resultados" aria-labelledby="results-heading">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <p class="section-eyebrow">Resultados</p>
+          <h2 class="section-title" id="results-heading">Impacto no atendimento e na agenda</h2>
+        </div>
+
+        <div class="results-grid" id="results-grid">
+          <article class="result-card">
+            <div class="result-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18"></path><path d="M5 21V7l8-4v18"></path><path d="M19 21V11l-6-4"></path><path d="M9 9h.01"></path><path d="M9 12h.01"></path><path d="M9 15h.01"></path><path d="M9 18h.01"></path></svg>
+            </div>
+            <div class="result-value" data-counter-index="0">23</div>
+            <h3 class="result-label">clínicas atendidas</h3>
+            <p class="result-desc">Operações atendendo no WhatsApp com padrão e agilidade.</p>
+          </article>
+
+          <article class="result-card">
+            <div class="result-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><path d="M8 10h8"></path><path d="M8 14h5"></path></svg>
+            </div>
+            <div class="result-value" data-counter-index="1">+68%</div>
+            <h3 class="result-label">de conversas atendidas</h3>
+            <p class="result-desc">Mais pacientes respondidos no almoço, à noite e nos finais de semana.</p>
+          </article>
+
+          <article class="result-card">
+            <div class="result-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+            </div>
+            <div class="result-value" data-counter-index="2">+23%</div>
+            <h3 class="result-label">de conversões</h3>
+            <p class="result-desc">Mais contatos interessados avançando até a avaliação.</p>
+          </article>
+
+          <article class="result-card">
+            <div class="result-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"></circle><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"></path><path d="M12 18V6"></path></svg>
+            </div>
+            <div class="result-value" data-counter-index="3">R$ 4.300</div>
+            <h3 class="result-label">em faturamento gerado por agentes de IA</h3>
+            <p class="result-desc">Receita vinda de contatos conduzidos até o agendamento.</p>
+          </article>
+        </div>
+
+        <p class="results-note">
+          Números obtidos em 2 clínicas de outro segmento. Os resultados variam conforme a estrutura e o volume de atendimento de cada clínica.
+        </p>
+
+        <div class="results-statement">
+          <p data-config="resultsStatement">Uma operação mais organizada, com mais oportunidades de atendimento e crescimento.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         COMO FUNCIONA A LOTTUS IA
+         ========================================================= -->
+    <section class="section how-section" id="como-funciona" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <p class="section-eyebrow">Como funciona</p>
+          <h2 class="section-title" id="how-heading">Da mensagem ao agendamento</h2>
+          <p class="section-subtitle">
+            Cinco etapas simples no atendimento diário da sua clínica.
+          </p>
+        </div>
+
+        <ol class="workflow-steps">
+          <li class="workflow-step">
+            <span class="step-number">01</span>
+            <h3>Paciente envia mensagem</h3>
+            <p>Pelo WhatsApp da clínica, a qualquer hora.</p>
+          </li>
+
+          <li class="workflow-step">
+            <span class="step-number">02</span>
+            <h3>Lottus IA responde</h3>
+            <p>Com as informações que sua clínica definiu.</p>
+          </li>
+
+          <li class="workflow-step">
+            <span class="step-number">03</span>
+            <h3>Horário combinado</h3>
+            <p>Consulta a agenda e oferece as opções.</p>
+          </li>
+
+          <li class="workflow-step">
+            <span class="step-number">04</span>
+            <h3>Agenda confirmada</h3>
+            <p>Marca, remarca ou cancela e confirma.</p>
+          </li>
+
+          <li class="workflow-step">
+            <span class="step-number">05</span>
+            <h3>Equipe assume</h3>
+            <p>Quando necessário, com o histórico da conversa.</p>
+          </li>
+        </ol>
+
+        <div class="scope-grid">
+          <div class="scope-card scope-card-do">
+            <div class="scope-header">
+              <p class="scope-kicker scope-kicker-do">Escopo ativo</p>
+              <h3>O que a secretária faz</h3>
+            </div>
+            <ul class="scope-list">
+              <li>Responde dúvidas frequentes sobre a clínica, localização e horários.</li>
+              <li>Informa sobre procedimentos e convênios previamente cadastrados.</li>
+              <li>Auxilia na qualificação e no agendamento de avaliações e consultas.</li>
+              <li>Consulta horários disponíveis conforme a configuração da agenda.</li>
+              <li>Auxilia em solicitações de cancelamentos e reagendamentos.</li>
+              <li>Encaminha demandas específicas para a equipe de atendimento.</li>
+            </ul>
+          </div>
+
+          <div class="scope-card scope-card-dont">
+            <div class="scope-header">
+              <p class="scope-kicker">Segurança e limites</p>
+              <h3>O que a secretária não faz</h3>
+            </div>
+            <ul class="scope-list">
+              <li>Não realiza diagnósticos clínicos ou avaliações médicas.</li>
+              <li>Não prescreve medicamentos nem orienta condutas clínicas.</li>
+              <li>Não substitui dentistas ou profissionais de saúde.</li>
+              <li>Não inventa informações, valores ou regras sobre a clínica.</li>
+              <li>Não confirma horários sem verificar a disponibilidade configurada.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="extension-callout">
+          <p>
+            <strong>Uma extensão da sua equipe de recepção:</strong> a Lottus IA reduz a sobrecarga operacional e evita oportunidades perdidas, mantendo sua equipe sempre no comando do relacionamento com o paciente.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         QUEM SOMOS (CARDS RESTAURADOS COM FOTOS REAIS)
+         ========================================================= -->
+    <section class="section about-section" id="quem-somos" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-intro">
+          <p class="section-eyebrow">Quem somos</p>
+          <h2 class="section-title" id="about-heading">Quem está por trás da Lottus</h2>
+          <p class="about-lead" data-config="aboutText">
+            A Lottus Marketing une tecnologia, atendimento e marketing para ajudar clínicas a organizar processos e aproveitar novas oportunidades.
+          </p>
+          <div class="owners-highlight">
+            <p data-config="ownersHighlight">Você fala diretamente com os donos, da apresentação à implantação.</p>
+          </div>
+        </div>
+
+        <div class="partners-grid" id="partners-grid">
+          <!-- Socio 1: Caua -->
+          <article class="partner-card" data-partner-index="0">
+            <div class="partner-media">
+              <img
+                src="assets/socio-tecnologia.jpg"
+                alt="Cauã, Fundador, tecnologia e implantação"
+                class="partner-photo"
+                width="900"
+                height="975"
+                loading="lazy"
+              >
+              <span class="partner-area-badge" data-partner-field="area">Tecnologia e implantação</span>
+            </div>
+            <div class="partner-body">
+              <div class="partner-head">
+                <h3 class="partner-name" data-partner-field="name">Cauã</h3>
+                <p class="partner-role" data-partner-field="role">Fundador, tecnologia e implantação.</p>
+              </div>
+              <ul class="partner-responsibilities" data-partner-field="responsibilities">
+                <li>Desenvolvimento de agentes de inteligência artificial.</li>
+                <li>Integrações e automações.</li>
+                <li>Sistemas e infraestrutura.</li>
+                <li>Implementação e manutenção das soluções.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Socio 2: Gustavo -->
+          <article class="partner-card" data-partner-index="1">
+            <div class="partner-media">
+              <img
+                src="assets/socio-comercial.jpg"
+                alt="Gustavo, Fundador, comercial e criação"
+                class="partner-photo"
+                width="900"
+                height="975"
+                loading="lazy"
+              >
+              <span class="partner-area-badge" data-partner-field="area">Comercial e criação</span>
+            </div>
+            <div class="partner-body">
+              <div class="partner-head">
+                <h3 class="partner-name" data-partner-field="name">Gustavo</h3>
+                <p class="partner-role" data-partner-field="role">Fundador, comercial e criação.</p>
+              </div>
+              <ul class="partner-responsibilities" data-partner-field="responsibilities">
+                <li>Prospecção e relacionamento comercial.</li>
+                <li>Estratégia de marketing.</li>
+                <li>Produção de vídeos e criativos.</li>
+                <li>Desenvolvimento de oportunidades comerciais.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INVESTIMENTO E IMPLANTACAO
+         ========================================================= -->
+    <section class="section investment-section" id="implantacao" aria-labelledby="investment-heading">
+      <div class="container">
+        <div class="investment-layout">
+          <div class="investment-info">
+            <p class="section-eyebrow">Investimento e implantação</p>
+            <h2 class="section-title" id="investment-heading">Projeto personalizado conforme a estrutura da sua clínica</h2>
+            <p class="investment-lead">
+              Cada clínica possui uma dinâmica própria. Por isso, o investimento é definido sob medida de acordo com a estrutura da operação, o volume de atendimentos, as integrações necessárias e o nível de personalização desejado.
+            </p>
+
+            <h3 class="deliverables-title">O que está contemplado na implantação</h3>
+            <ul class="deliverables-grid">
+              <li>
+                <span class="check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                <span>Configuração personalizada do tom e fluxo da clínica</span>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                <span>Integração com o WhatsApp da clínica</span>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                <span>Cadastro completo de procedimentos, convênios e informações</span>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                <span>Integração com agenda, quando aplicável</span>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                <span>Testes assistidos e validação antes da ativação</span>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                <span>Acompanhamento próximo após a implantação</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pilot-card">
+            <p class="pilot-kicker">Piloto inicial de 30 dias</p>
+
+            <blockquote class="pilot-quote">
+              “Estamos abrindo vagas para clínicas que desejam experimentar uma nova forma de atender seus pacientes.”
+            </blockquote>
+
+            <p class="pilot-desc">
+              Comece com um piloto estruturado de 30 dias para validar a Lottus IA na rotina real da sua clínica, com configuração guiada e acompanhamento direto da nossa equipe.
+            </p>
+
+            <a
+              href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+              class="btn btn-primary btn-lg btn-block"
+              data-wa-cta="proposal"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Pedir proposta no WhatsApp</span>
+            </a>
+
+            <p class="pilot-footnote">
+              <strong>Transparência nos custos:</strong> eventuais custos de utilização de serviços de terceiros, como mensagens da plataforma WhatsApp, podem variar conforme o volume de uso e são apresentados de forma detalhada durante a proposta.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PERGUNTAS FREQUENTES (FAQ)
+         ========================================================= -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="section-header section-header-center">
+          <p class="section-eyebrow">Perguntas frequentes</p>
+          <h2 class="section-title" id="faq-heading">Respostas diretas para as principais dúvidas</h2>
+          <p class="section-subtitle">
+            Clareza técnica e comercial sobre implantação, segurança e funcionamento da Lottus IA na sua clínica.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>1. A Lottus IA substitui minha recepcionista?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel-inner">
+                <p>Não. A Lottus IA atua como uma extensão da sua equipe de recepção. Ela absorve o primeiro atendimento, responde dúvidas frequentes e organiza informações de agendamento para que sua recepcionista tenha mais tempo para acolher os pacientes presenciais e cuidar de demandas mais complexas.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>2. A solução funciona fora do horário comercial?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel-inner">
+                <p>Sim. A secretária virtual funciona 24 horas por dia, incluindo horário de almoço, período noturno, finais de semana e feriados. Assim, pacientes que enviam mensagem fora do expediente recebem atendimento imediato e já avançam no processo de agendamento.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>3. Posso continuar utilizando meu número atual de WhatsApp?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel-inner">
+                <p>Na maioria dos casos, sim. Durante a etapa de avaliação técnica, analisamos como o número atual da clínica é utilizado hoje e indicamos o formato de conexão mais adequado e seguro para manter o atendimento organizado sem prejudicar a rotina da equipe.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>4. A IA consegue agendar consultas automaticamente?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel-inner">
+                <p>Sim, respeitando o modelo definido para a sua clínica. Quando há integração com agenda compatível, a secretária consulta os horários disponíveis e realiza ou reserva o agendamento. Quando a clínica prefere confirmação manual, a IA coleta todos os dados e preferências de horário e entrega pronto para a recepção confirmar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span>5. É possível integrar com minha agenda?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-panel-inner">
+                <p>Avaliamos a agenda ou software odontológico que sua clínica utiliza já na proposta. Ferramentas como Google Agenda e sistemas com suporte à integração podem ser conectados diretamente; quando o software interno não possui integração aberta, estruturamos um fluxo assistido eficiente para sua equipe.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+                <span>6. O paciente consegue falar com uma pessoa?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6">
+              <div class="faq-panel-inner">
+                <p>Sim, a qualquer momento. Se o paciente solicitar falar com um atendente ou se surgir uma situação que exija avaliação humana, a secretária encaminha a conversa para a equipe da clínica preservando todo o histórico já coletado.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-7" id="faq-btn-7">
+                <span>7. Quanto tempo demora para implementar?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-7" role="region" aria-labelledby="faq-btn-7">
+              <div class="faq-panel-inner">
+                <p>O prazo varia conforme o nível de personalização e as integrações envolvidas. Após o alinhamento das informações da clínica, estruturamos a configuração, conduzimos testes práticos junto com você e liberamos o atendimento assim que tudo estiver validado.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-8" id="faq-btn-8">
+                <span>8. Como funciona a configuração das informações da clínica?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-8" role="region" aria-labelledby="faq-btn-8">
+              <div class="faq-panel-inner">
+                <p>Nós conduzimos o levantamento completo junto com você: procedimentos oferecidos, convênios atendidos, endereço, horários de funcionamento, regras de agendamento e tom de voz. Toda atualização futura de informações também é simples de realizar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-9" id="faq-btn-9">
+                <span>9. A solução é segura e respeita a LGPD?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-9" role="region" aria-labelledby="faq-btn-9">
+              <div class="faq-panel-inner">
+                <p>Sim. A Lottus IA é estruturada seguindo boas práticas de privacidade e proteção de dados previstas na LGPD, coletando apenas as informações estritamente necessárias para o atendimento administrativo e o agendamento solicitado pelo próprio paciente.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-10" id="faq-btn-10">
+                <span>10. O que acontece quando a inteligência artificial não sabe responder?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-10" role="region" aria-labelledby="faq-btn-10">
+              <div class="faq-panel-inner">
+                <p>A secretária é configurada para nunca inventar respostas nem dar orientações clínicas. Quando surge uma pergunta fora das informações cadastradas ou que exige análise da equipe, ela responde de forma transparente e direciona a solicitação para o atendimento humano da clínica.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         OUTROS SERVICOS
+         ========================================================= -->
+    <section class="section services-section" id="servicos" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Outros serviços da Lottus Marketing</p>
+          <h2 class="section-title" id="services-heading">Soluções complementares para atrair e converter mais clientes</h2>
+          <p class="section-subtitle">
+            Além da Lottus IA, apoiamos o crescimento digital de clínicas e empresas com marketing orientado a resultado.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+            </div>
+            <h3>Gestão de Tráfego Pago</h3>
+            <p>Estratégias de anúncios para atrair potenciais clientes e gerar oportunidades comerciais.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2"></rect></svg>
+            </div>
+            <h3>Edição de Vídeos e Criativos</h3>
+            <p>Produção e edição de conteúdos para redes sociais e campanhas de marketing.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+            </div>
+            <h3>Sites e Landing Pages</h3>
+            <p>Desenvolvimento de páginas profissionais focadas em apresentação, conversão e geração de contatos.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="6" height="6" rx="1"></rect><rect x="16" y="3" width="6" height="6" rx="1"></rect><rect x="9" y="15" width="6" height="6" rx="1"></rect><path d="M5 9v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9"></path><path d="M12 14v1"></path></svg>
+            </div>
+            <h3>Automações Inteligentes</h3>
+            <p>Automatização de processos para reduzir tarefas manuais e melhorar a eficiência operacional.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAMADA FINAL PARA ACAO
+         ========================================================= -->
+    <section class="section final-cta-section" id="contato" aria-labelledby="final-cta-heading">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-content">
+            <h2 class="final-cta-title" id="final-cta-heading" data-config="finalCtaTitle">
+              Enquanto sua equipe cuida dos pacientes, a Lottus IA cuida das oportunidades.
+            </h2>
+            <p class="final-cta-subtitle" data-config="finalCtaSubtitle">
+              Converse com nossa equipe e veja como a secretária virtual pode ajudar no atendimento da sua clínica.
+            </p>
+            <div class="final-cta-actions">
+              <a
+                href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+                class="btn btn-primary btn-lg"
+                data-wa-cta="finalCta"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Quero conhecer a Lottus IA</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       RODAPE
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#inicio" class="brand-lockup footer-brand-lockup">
+            <span class="brand-logo-wrap">
+              <img src="assets/logo.png" alt="Logo Lottus Marketing" class="brand-logo" width="30" height="30">
+            </span>
+            <span class="brand-name" data-config="companyName">Lottus Marketing</span>
+          </a>
+          <p class="footer-desc">
+            Tecnologia, automação e marketing para clínicas que querem atender melhor e aproveitar mais oportunidades.
+          </p>
+          <p class="footer-location" data-config="location">Santos/SP</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#demonstracao">Demonstração</a></li>
+            <li><a href="#resultados">Resultados</a></li>
+            <li><a href="#como-funciona">Como funciona</a></li>
+            <li><a href="#quem-somos">Quem somos</a></li>
+            <li><a href="#implantacao">Implantação</a></li>
+            <li><a href="#faq">Perguntas frequentes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul class="footer-links">
+            <li>
+              <a
+                href="https://wa.me/5513982336521?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lottus%20IA%20e%20gostaria%20de%20conversar%20sobre%20a%20secret%C3%A1ria%20virtual."
+                data-wa-cta="footer"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="footer-wa-link"
+              >
+                WhatsApp: <span data-wa-display>+55 13 98233-6521</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com/lottus_marketing" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">
+                Instagram: <span data-config="instagramHandle">@lottus_marketing</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://lottusmarketing.com.br" data-config-href="domainUrl" target="_blank" rel="noopener noreferrer">
+                <span data-config="domain">lottusmarketing.com.br</span>
+              </a>
+            </li>
+            <li id="footer-email-row" hidden>
+              <a href="mailto:" id="footer-email-link">
+                <span id="footer-email-text"></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          &copy; <span id="current-year"></span> <span data-config="companyName">Lottus Marketing</span>. Todos os direitos reservados.
+          <span id="footer-legal-extra" hidden></span>
+        </p>
+        <div class="footer-legal-links">
+          <a href="politica-de-privacidade.html" class="footer-privacy-link">Política de Privacidade</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
